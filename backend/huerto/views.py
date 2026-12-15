@@ -76,7 +76,7 @@ class CosechasViewSet(viewsets.ModelViewSet):
             cultivo = Cultivos.objects.get(id_cultivos=id_cultivo)
 
             if cultivo.estado == "En Crecimiento" or cultivo.estado == "Listo para Cosecha":
-                serializer = CosechaSerializer(data=request.data)
+                serializer = CosechasSerializer(data=request.data)
                 if serializer.is_valid():
                     serializer.save()
 
