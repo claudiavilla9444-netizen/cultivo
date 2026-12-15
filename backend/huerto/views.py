@@ -81,6 +81,7 @@ class CosechasViewSet(viewsets.ModelViewSet):
                     serializer.save()
 
                     return Response({"message": "Cosecha registrada correctamente"})
+                return Response({"error": "error"}, status=status.HTTP_400_BAD_REQUEST)
 
             else:
                 return Response(
