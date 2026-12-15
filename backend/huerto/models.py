@@ -43,7 +43,7 @@ class Cosechas(models.Model):
     id_cosecha = models.AutoField(primary_key=True)
     cultivo = models.ForeignKey('Cultivos', on_delete=models.CASCADE, db_column='cultivo_id')
     fecha_cosecha = models.DateField()
-    peso_total_Kg = models.DecimalField(max_digits=6, decimal_places=2)
+    peso_total_kg = models.DecimalField(max_digits=6, decimal_places=2)
     calidad = models.CharField(max_length=50)
     observaciones =models.TextField(blank=True, null=True)
 
